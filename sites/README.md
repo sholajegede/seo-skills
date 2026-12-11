@@ -8,10 +8,12 @@ Each folder has profile.md, RUNBOOK.md, log.md, inventory.csv, facts.md, monitor
 | sholajegede.com + /agent-identity | ~/Downloads/sholajegede-portfolio, ~/Downloads/agent-identity | sc-domain:sholajegede.com | yes | Mon 10:12 | 3rd, 10:14 |
 | useferry.dev | ~/Downloads/ferry | sc-domain:useferry.dev | yes | Tue 11:17 | 4th, 11:19 |
 | devrel.studio | ~/Downloads/devrel_studio | sc-domain:devrel.studio | yes | Wed 11:23 | 5th, 11:21 |
+| selfra.ai | ~/Downloads/selfra-ai | sc-domain:selfra.ai | yes | Thu 11:27 | 6th, 11:29 |
 
 Times are Lagos time. Runs need the Mac awake and the Claude desktop app open.
 
 ## Waiting on something
+- Selfra: after the blog deploy, request indexing for /blog, the 12 posts, /pricing and /how-it-works (about 10 a day).
 - Ferry: Shola's approval of docs/restructure.md. Until then weekly runs write only /blog posts from its section 9 list.
 - Windage: /data title and description, once Search Console has two more weeks of query data (from 25 Dec 2026). The weekly run picks it up under title-meta-ctr.
 - Mopbill: set up a folder here with the same files when the site is live.
