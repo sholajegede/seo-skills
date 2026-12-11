@@ -12,9 +12,10 @@ Paths on Shola's Mac:
 2. One new blog post per weekly run, written as `content/blog/<slug>.md` and left uncommitted. Shola reviews and publishes by committing.
 3. Never touch Convex functions, the schema, auth (Clerk, src/proxy.ts) or anything under /admin.
 4. Change at most two existing page templates per weekly run. If nothing clears the bar, change nothing and log why.
-5. Selfra has no customers yet. Never invent a customer, a result, a quote, a stat or a name. Facts come from facts.md or a linked, dated source. Anything else is Shola's opinion, written with "I think".
+5. Selfra has no customers yet. Never invent a customer, a result, a quote, a stat or a name. Facts come from facts.md or a linked, dated source. Anything else is an opinion, written with "we think".
 
-## Writing rules (Shola's voice, no AI slop)
+## Writing rules (no AI slop)
+- Posts are credited to the Selfra team, never to Shola by name. Write as "we" (we think, we checked), and call Selfra "our product" where it comes up.
 - Plain and conversational, like a coworker who's also a friend teaching you: contractions, connected sentences, "Take X as an example". Not stiff, not clipped fragments.
 - Titles under 60 characters with the searched words first; descriptions under 155 characters that say what the reader gets.
 - Open with a short answer (2 to 3 sentences). Every H2 answers its own question in its first sentence.
