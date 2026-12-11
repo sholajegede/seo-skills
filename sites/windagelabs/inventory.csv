@@ -1,0 +1,25 @@
+url,section,title,gsc_impressions_3m,gsc_clicks_3m,gsc_position,schema,action
+/,home,Windage Labs: independent research on what AI costs to run,377,1,4.9,"ResearchOrganization Person WebSite",keep
+/research,research,Research | Windage Labs,83,0,7.1,"CollectionPage ItemList",keep
+/data,data,LLM price tracker and open data | Windage Labs,540,0,8.2,"Dataset DataDownload FAQPage",title-meta after more data
+/methodology,trust,Methodology | Windage Labs,190,0,5.1,TechArticle,watch
+/advisory,conversion,AI cost audits | Windage Labs,59,0,5.0,"Service Offer FAQPage",watch
+/about,trust,About | Windage Labs,142,0,5.4,,keep
+/contact,conversion,Contact | Windage Labs,,,,ContactPage,keep
+/independence,trust,Independence and conflicts of interest | Windage Labs,,,,,keep
+/changelog,trust,Changelog | Windage Labs,12,1,6.9,,keep
+/methodology/changelog,trust,Method changelog | Windage Labs,,,,,keep
+/subscribe,conversion,The Windage Note | Windage Labs,,,,,keep
+/legal/privacy,legal,Privacy | Windage Labs,,,,,keep
+/legal/terms,legal,Terms | Windage Labs,25,0,4.5,,keep
+/insights/top-tiers-cheaper,insights,(new seoTitle) LLM API price history: Claude Opus; Gemini Pro; OpenAI Sol,,,,Article,seoTitle added
+/insights/claude-haiku-peak-and-fall,insights,(new seoTitle) Claude Haiku API price history since Mar 2024,,,,Article,seoTitle added
+/insights/claude-opus-price-cuts,insights,(new seoTitle) Claude Opus API price history since Mar 2024,,,,Article,seoTitle added
+/insights/gemini-flash-peak-and-fall,insights,(new seoTitle) Gemini Flash API price history since Jul 2024,,,,Article,seoTitle added
+/research/how-we-count-the-cost-of-one-task,explainer,How we count the cost of one task | Windage Labs,38,0,4.4,TechArticle,keep
+/research/why-we-report-the-mean,explainer,Why we report the mean cost per task | Windage Labs,,,,TechArticle,keep
+/research/how-to-read-your-cached-token-bill,explainer,How to read the cached tokens on your bill | Windage Labs,,,,TechArticle,keep
+/research/how-to-read-the-pareto-line,explainer,How to read the Pareto line | Windage Labs,,,,TechArticle,keep
+/research/how-we-pick-a-task-set,explainer,How we pick a task set | Windage Labs,,,,TechArticle,keep
+/research/what-a-pass-rate-means,explainer,What a pass rate means | Windage Labs,,,,TechArticle,keep
+/research/mastra-vs-langchain-pilot,gone,,51,0,49.7,,410 Gone

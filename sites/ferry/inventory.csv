@@ -1,0 +1,14 @@
+url,type,status,clicks_16m,impressions_16m,ctr,position,top_query,notes
+/,home,ok,3,27,11%,3.2,ferry file manager,
+/compare/ferry-vs-pairdrop,compare,ok,0,59,0%,8.9,pairdrop vs snapdrop,
+/compare,compare-index,ok,0,44,0%,6.0,,
+/compare/ferry-vs-airdrop,compare,ok,0,16,0%,,airdrop for linux,
+/compare/ferry-vs-localsend,compare,ok,0,14,0%,5.1,pairdrop vs localsend,
+/compare/ferry-vs-smash,compare,ok,0,12,0%,6.7,,
+/privacy,legal,ok,0,7,0%,8.1,,
+/extension,product,ok,0,5,0%,4.8,,
+/agents,product,ok,0,5,0%,8.8,,
+/compare/ferry-vs-send-anywhere,compare,ok,0,4,0%,30.5,,
+/compare/ferry-vs-quick-share,compare,ok,0,3,0%,9.0,,
+/blog,blog-index,new,,,,,,added 2026-12-11
+/blog/pairdrop-vs-snapdrop,blog,new,,,,,pairdrop vs snapdrop,added 2026-12-11; 27 impressions on pairdrop/snapdrop queries

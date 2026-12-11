@@ -1,0 +1,18 @@
+url,type,count_in_sitemap,status,clicks_16m,impressions_16m,position,notes
+/,home,1,ok,19,235,~16,"apex + www rows in GSC; www now 308s to apex (11 Dec)"
+/pricing,product,1,ok,0,46,~7,"?currency= variants indexed from the old page; canonical added 11 Dec"
+/demo,product,1,ok,0,6,4.7,
+/contact,info,1,ok,0,3,3.0,
+/privacy,legal,1,ok,0,9,22.0,
+/terms,legal,1,ok,0,6,6.0,
+/jobs,hub,1,ok,0,1,2.0,"203 listings, 10 Dec"
+/jobs/<slug>,job,204,new,0,0,,"JobPosting schema; expire on their own"
+/jobs/companies/<slug>,company,72,new,0,0,,
+/jobs/roles/<family>,role,9,new,0,0,,
+/jobs/salaries,data,1,new,0,0,,"split by region 11 Dec"
+/jobs/remote | /jobs/contract | /jobs/visa-sponsorship,list,3,new,0,0,,
+/blog,blog-index,1,new,0,0,,
+/blog/<slug>,blog,4,new,0,0,,"rewritten 11 Dec; indexing requested"
+/hire,hub,1,ok,0,1,2.0,
+/@<handle>,portfolio,1,ok,0,0,,
+kinde.devrel.studio,client,0,noindex,0,20,2.6,"noindex added 11 Dec"

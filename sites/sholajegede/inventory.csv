@@ -1,0 +1,26 @@
+url,type,status,clicks_16m,impressions_16m,ctr,position,top_query,notes
+/,home,ok,25,830,3.0%,5.1,shola jegede,includes www; www now 301s to apex
+/packages/convex-github,package,ok,4,1331,0.3%,8.3,convex github,most queries want Convex's own GitHub; new title 2026-12-11
+/packages/mcp-starter-kit,package,ok,1,205,0.5%,6.6,mcp starter,new title 2026-12-11
+/hire,hire,ok,1,144,0.7%,9.2,hire model-glue developers,off-intent query
+/writing,list,ok,2,220,0.9%,12,,includes www
+/packages/convex-livekit,package,ok,1,105,1%,12.2,,new title 2026-12-11
+/speaking,list,ok,1,62,1.6%,7.2,,
+/work,list,ok,0,166,0%,6.8,,includes www
+/packages/convex-linear,package,ok,0,75,0%,8.0,convex linear,new title 2026-12-11
+/packages/ferry-send,package,ok,0,57,0%,4.5,,new title 2026-12-11
+/packages/convex-kinde-billing,package,ok,0,51,0%,9.7,convex billing,new title 2026-12-11
+/blog,list,ok,0,50,0%,6.8,,canonical added 2026-12-11
+/packages/kinde-ai-policy,package,ok,0,26,0%,8.2,kinde ai,new title 2026-12-11
+/packages/convex-sentry,package,ok,0,26,0%,11.7,convex sentry,new title 2026-12-11
+/packages/convex-flutterwave,package,ok,0,26,0%,8.2,,new title 2026-12-11
+/packages/convex-slack,package,ok,0,25,0%,5.6,,new title 2026-12-11
+/packages/convex-langfuse,package,ok,0,25,0%,16.2,,new title 2026-12-11
+/packages/kinde-tenant-guard,package,ok,0,24,0%,38.0,,
+/packages/kinde-testkit,package,ok,0,20,0%,25.4,,
+/work/jev-gatehouse,case-study,ok,0,19,0%,8.1,jev tool calling,
+/agent-identity,hub,new,0,0,,,,live 2026-12-10; canonical + schema added 2026-12-11
+/agent-identity/guide,guide-index,new,0,0,,,,
+/agent-identity/guide/1,guide-chapter,new,0,0,,,,title now "What is AI agent identity?"
+/agent-identity/research,research,new,0,0,,,,
+/videos,list,thin,,,,,,not in sitemap until a playlist exists in site-data.ts
