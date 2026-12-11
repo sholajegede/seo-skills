@@ -12,3 +12,19 @@ url,type,status,clicks_16m,impressions_16m,ctr,position,top_query,notes
 /compare/ferry-vs-quick-share,compare,ok,0,3,0%,9.0,,
 /blog,blog-index,new,,,,,,added 2026-12-11
 /blog/pairdrop-vs-snapdrop,blog,new,,,,,pairdrop vs snapdrop,added 2026-12-11; 27 impressions on pairdrop/snapdrop queries
+/for/video-editors,for,new,,,,,send large video to client,title shortened 11 Dec
+/for/photographers,for,new,,,,,file transfer for photographers,title shortened 11 Dec
+/for/designers,for,new,,,,,file transfer for designers,title shortened 11 Dec
+/pricing,pricing,ok,,,,,,description shortened 11 Dec
+/request,product,new,,,,,request files from client,
+/blog/wetransfer-alternatives,blog,new,,,,,wetransfer alternatives,
+/blog/wetransfer-free-limit,blog,new,,,,,wetransfer free limit,
+/blog/cancel-wetransfer-subscription,blog,new,,,,,how to cancel wetransfer,
+/blog/send-large-video-to-client,blog,new,,,,,send large video to client,
+/blog/send-raw-photos-to-client,blog,new,,,,,send raw photos to client,
+/blog/best-file-transfer-for-photographers,blog,new,,,,,best file transfer for photographers,
+/blog/best-file-transfer-for-video-editors,blog,new,,,,,best file transfer for video editors,
+/blog/password-protect-file-link,blog,new,,,,,password protect download link,
+/students,paused,noindex,,,,,,
+/teams,paused,noindex,,,,,,
+/enterprise,paused,noindex,,,,,,

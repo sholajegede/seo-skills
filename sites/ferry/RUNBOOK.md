@@ -32,7 +32,7 @@ If Chrome or Search Console can't be reached, skip those steps and say so in the
 ## Weekly run
 1. Read profile.md, the log tail and inventory.csv. Run `git status` in the repo.
 2. Pull Search Console pages and queries for Ferry → `seo-performance-audit`. Update inventory.csv. Add new query ideas to the profile backlog.
-3. Read `docs/restructure.md` in the repo. Pick the next post: the next /blog item in its section 9 list that has no file in content/blog yet. A freelancer query that already gets impressions beats the list order. `seo-content-brief` → write the post in `content/blog/<slug>.md` (frontmatter: title under 55 chars, description under 155, date, updated) → `seo-content-qa`. Link to the matching /compare page and one earlier post.
+3. Pick the next post from the backlog in profile.md (the restructure list in docs/restructure.md section 9 is done). A freelancer query that already gets impressions beats the list order. `seo-content-brief` → write the post in `content/blog/<slug>.md` (frontmatter: title under 55 chars, description under 155, date, updated) → `seo-content-qa`. Link to the matching /compare page and one earlier post.
 4. If a post is older than 90 days and has impressions at position 4–20, re-check its facts, update `updated`, and fix the title with `title-meta-ctr`. This counts as the week's change if there was no new post.
 5. Check: `npx --no-install tsc --noEmit`. Write `audit-YYYY-MM-DD.md` only if something was found; always add one log line; give the commit commands.
 
@@ -41,12 +41,12 @@ If Chrome or Search Console can't be reached, skip those steps and say so in the
 2. Re-check the competitor facts in `src/lib/compare.ts` on their live sites. Update rows that changed and the `checked` month. List what changed in the audit.
 3. Request indexing in Search Console for posts published in the last month that are not indexed.
 4. `best-of-list-inclusion`: find one "AirDrop alternatives" / "file transfer tools" list where Ferry fits. Write the pitch for Shola; don't send it.
-5. Run `ai-search-visibility` for: "WeTransfer alternative for freelancers", "best way to send a large video to a client", "Snapdrop alternative". Note whether Ferry shows up.
+5. Run `ai-search-visibility` for: "WeTransfer alternative for freelancers", "best way to send a large video to a client", "how should a photographer deliver photos to a client". Note whether Ferry shows up.
 
 ## Shared steps (see ../SHARED.md)
 Weekly, at the end of the run:
 - A. If this run wrote a new page, draft its LinkedIn and X posts in `socials/`.
-- B. Make `ai-baseline.md` if it doesn't exist, using the prompts "WeTransfer alternative for freelancers", "best way to send a large video to a client", "Snapdrop alternative". Otherwise re-run them and note only changes.
+- B. Make `ai-baseline.md` if it doesn't exist, using the prompts "WeTransfer alternative for freelancers", "best way to send a large video to a client", "how should a photographer deliver photos to a client". Otherwise re-run them and note only changes.
 - E. Add every URL this run changed to `monitor.csv`, and re-check the URLs from the last run.
 - F. Read Bing Search Performance and AI Performance next to Search Console.
 Monthly, at the end of the run:

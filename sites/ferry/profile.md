@@ -27,8 +27,30 @@ Every SEO page ends with the send button ("Send a file now, free") and one Pro l
 3. Alternatives after a change ("Snapdrop alternatives after LimeWire", "WeTransfer free limit").
 4. Problem posts ("AirDrop not working", "file too large to email").
 
-## Backlog
-The page list is section 9 of `~/Downloads/ferry/docs/restructure.md`. The Ferry build chat makes the /for/ pages, the a-vs-b /compare pages and batch 1 of the posts as part of the restructure. A weekly run writes only /blog posts from that list that don't exist yet in content/blog, in the list's order. After that list is done: PairDrop vs LocalSend, AirDrop for Linux, iPhone to Windows (free-tier traffic).
+## Live pages for the freelancer customer (11 Dec 2026)
+- /for/video-editors, /for/photographers, /for/designers (problem, flow, pricing, FAQ)
+- /pricing (Free vs Pro $12/mo, $120/yr), /request (file requests)
+- /compare: Ferry vs WeTransfer, Smash, Dropbox Transfer, Filemail, AirDrop, PairDrop, Send Anywhere, LocalSend, SwissTransfer, Quick Share; and WeTransfer vs Smash, Dropbox Transfer, Filemail, SwissTransfer; Smash vs Filemail
+- /blog: wetransfer-alternatives, wetransfer-free-limit, cancel-wetransfer-subscription, send-large-video-to-client, send-raw-photos-to-client, best-file-transfer-for-photographers, best-file-transfer-for-video-editors, password-protect-file-link, pairdrop-vs-snapdrop
+- Paused and kept out of search: /students, /teams, /enterprise (noindex since 11 Dec). /agents and /developers stay indexed for the developer audience.
+
+## Backlog (freelancer posts, in order; a query that already gets impressions jumps the queue)
+Every competitor fact is checked live on the day, with the date in the post.
+1. How to deliver wedding photos to a client (photographers; compare client-gallery tools like Pixieset and Pic-Time with a plain delivery link, honestly)
+2. WeTransfer pricing explained (plans, limits, what changed for free users), the Voicy "X pricing" page
+3. How to get large files from a client (file requests vs shared folders)
+4. How to send 4K or ProRes footage to a client
+5. Is WeTransfer safe for client files? (what it stores, for how long, who can open a link)
+6. WeTransfer link expired: what to do and how to stop it happening
+7. Google Drive vs WeTransfer for sending files to clients
+8. Dropbox Transfer alternatives for freelancers
+9. How to know when a client downloaded your file
+10. Frame.io alternatives for sending cuts for review (only if Ferry's facts hold up next to review tools; otherwise skip)
+11. Best file transfer for designers
+12. Smash pricing explained; Filemail pricing explained
+Free-tier traffic, after the list: PairDrop vs LocalSend, AirDrop for Linux, iPhone to Windows.
+
+## New /for/ segments (propose to Shola, don't build): wedding photographers, real-estate photographers, podcast editors, 3D and motion designers. Each needs its own real problems, not a copy of /for/photographers.
 
 ## Rules
 - Every claim about another tool is checked on its live site or docs on the day of writing, and the post says the date. Every claim about Ferry matches the code (src/lib/content.ts faqs, src/lib/compare.ts `ferry` object).
