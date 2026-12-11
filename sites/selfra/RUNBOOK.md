@@ -8,7 +8,7 @@ Paths on Shola's Mac:
 - Skills: `~/Downloads/seo-skills/skills/<skill>/SKILL.md`. Read a skill's SKILL.md before using it.
 
 ## Hard rules
-1. Never run git or deploy. Run `git status` first and don't edit files with uncommitted changes. End with one code block of commit commands that starts with `cd ~/Downloads/selfra-ai`, adds only the files this run wrote by path, one command per line, conventional commit message, no co-author or "Generated with" lines. Never stage BUILD_PLAN.md, PROGRESS.md, CLAUDE.md or AGENTS.md.
+1. Never run git or deploy. Run `git status` first and don't edit files with uncommitted changes. End with one code block of commit commands that starts with `cd ~/Downloads/selfra-ai`, adds only the files this run wrote by path (the post, its cover in public/blog/, its drawing in public/blog/art/ and the two scripts if changed), one command per line, conventional commit message, no co-author or "Generated with" lines. Never stage BUILD_PLAN.md, PROGRESS.md, CLAUDE.md or AGENTS.md.
 2. One new blog post per weekly run, written as `content/blog/<slug>.md` and left uncommitted. Shola reviews and publishes by committing.
 3. Never touch Convex functions, the schema, auth (Clerk, src/proxy.ts) or anything under /admin.
 4. Change at most two existing page templates per weekly run. If nothing clears the bar, change nothing and log why.
@@ -23,6 +23,9 @@ Paths on Shola's Mac:
 - Each post is about the outcome the founder wants (leads, calls, deals), not how Selfra is built.
 - Run `avoid-ai-writing` on every draft. Banned: "delve", "landscape", "unlock", "leverage", "seamless", "robust", "game-changer", "in today's", "it's not X, it's Y", "whether you're X or Y", rhetorical-question headings, closing summaries, em dashes, "lands".
 - Markdown only uses what src/lib/blog/markdown.ts renders. End with "## Questions people ask" (3 to 5 ### questions) and "## Sources".
+- Every post is designed, not just written. Fill all the front matter: category (Getting customers, Writing posts or Buying guides), cover, coverAlt, takeaways (three short points split by " | "), quote (one line from the post for the pull quote) and rank. Read the notes at the top of src/lib/blog/server.ts.
+- Each post gets its own drawing. Add a new function to scripts/blog-art.mjs in the same style (flat fills, thick ink outline, Selfra colours, one object that shows the post's idea, no text except a symbol), add its look to scripts/blog-covers.mjs, set `cover:` to its name, then run `node scripts/blog-covers.mjs`. Look at the SVG before you finish. Reuse a drawing only if nothing new fits.
+- Give the body some shape: a table when comparing, a numbered list for steps, a short `>` callout for the one thing to remember.
 - Link to /how-it-works or /pricing, and to at least two other posts. Link /compare/ghostwriter or /compare/taplio when the post weighs them.
 
 ## How to read Search Console
